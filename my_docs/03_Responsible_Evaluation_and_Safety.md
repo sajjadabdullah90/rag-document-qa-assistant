@@ -46,3 +46,7 @@ A clear report describes the documents, test-set design, baseline, experiments, 
 A good failure analysis uses evidence. For each failed question, show the retrieved chunks and explain whether the problem came from search, chunking, or the prompt. If no relevant passage exists in the documents, classify the expected behavior as a refusal rather than a retrieval failure. This approach makes the evaluation more informative than reporting a single accuracy number.
 
 The purpose of an experiment is not to produce perfect scores. It is to understand system behavior, make controlled changes, and report what the evidence shows. Honest limitations and reproducible methods are essential parts of responsible AI engineering.
+
+
+## Reproducibility and maintenance
+A reproducible project records the model names, package versions, chunk settings, overlap, retrieval count, prompt version, and date of each experiment. If a document changes, its chunks and embeddings should be regenerated so that retrieval does not use stale content. A production system should also define who can add, replace, or remove documents and should keep an audit trail of those changes without retaining unnecessary personal data. Before sharing a notebook, clear outputs that might expose credentials or private content, but preserve the evidence needed to understand the experiment. These practices make results easier to review and reduce accidental disclosure.
