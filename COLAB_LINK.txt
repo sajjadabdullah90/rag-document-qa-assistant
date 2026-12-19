@@ -1,0 +1,4 @@
+Google Colab notebook:
+https://colab.research.google.com/drive/1gRU6GCg8Yh95zLHtCt8w56QBo641jFaW?usp=sharing
+
+Before sharing for assessment, confirm the notebook permission is set to: Anyone with the link — Viewer.
