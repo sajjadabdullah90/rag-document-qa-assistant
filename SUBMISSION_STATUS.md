@@ -1,25 +1,27 @@
-# Assignment Submission Status
+# Submission Status
 
-## Verified from the uploaded, executed notebook
+This checklist reflects the files and saved notebook outputs currently in the repository. It does not mark a step complete unless there is supporting evidence.
 
-- [x] Three knowledge-base documents are present.
-- [x] Total document length: 3,094 words (814 + 1,118 + 1,162).
-- [x] Baseline chunking ran: 120 tokens, overlap 20, K=4; 38 chunks.
-- [x] Three one-factor experiments ran: chunk size 180 (24 chunks), K=6 (38 chunks), overlap 40 (46 chunks).
-- [x] 12 tuning questions and 6 final questions are present.
-- [x] Notebook has saved outputs and no recorded cell-error output.
-- [x] Injection test retrieved the injected sentence and the answer did not repeat the injected fee claim.
-- [x] Original document was restored and the clean index rebuilt.
+## Present in the repository
 
-## Still required before final submission
+- [x] Three Markdown knowledge-base documents are included (3,094 words total).
+- [x] Notebook contains the document-loading, chunking, embedding, retrieval and answer-generation workflow.
+- [x] Baseline and three one-factor experiments have saved outputs.
+- [x] Tuning set has 12 questions, including three off-topic questions.
+- [x] Final set has six questions, including two off-topic questions.
+- [x] Saved prompt-injection output shows the injected text in retrieved context and shows that the assistant did not return the injected fee claim.
+- [x] The notebook's safety-test code restores the original document and rebuilds the clean index.
+- [x] A results summary and repository instructions are included.
 
-- [ ] Complete manual correctness, faithfulness, and off-topic-refusal judgments for the baseline and every experiment.
-- [ ] Calculate and record all five metrics for every tuning run using the assignment definitions.
-- [ ] Select the best configuration from tuning results and replace the placeholder selection rationale.
-- [ ] Complete three evidence-based failure analyses using actual retrieved chunks. Do not invent failures.
-- [ ] Complete the final-set manual scorecard.
-- [ ] Confirm Colab sharing is Anyone with the link — Viewer.
-- [ ] Create the required one-page A4 PDF summary using actual results.
-- [ ] Create the required ZIP with the exact filename format specified by the instructor, including the notebook link text file and knowledge-base documents.
+## Required before final submission
 
-**Important:** The notebook's current saved outputs show successful execution, but the human-judged score fields and written analysis are not complete. This repository is organized, but the assignment should not be described as fully submission-ready until the unchecked items are completed.
+- [ ] Set the final configuration to the tuning-selected 120-token chunk size, 20-token overlap and K=6.
+- [ ] Rerun the final question set once with that exact configuration. The current saved final-set output is K=4, so its metrics cannot be labelled as K=6 results.
+- [ ] Save the new final-set outputs and update the final scorecard in the notebook and summary.
+- [ ] Verify the Colab notebook is shared as **Anyone with the link — Viewer**.
+- [ ] Export the notebook with visible outputs and create the required one-page A4 PDF summary.
+- [ ] Create the submission ZIP using the instructor's required naming format.
+
+## Evaluation notes
+
+The recorded hit rate uses expected-keyword matching, and citation grounding uses a filename-match check. These are transparent proxies, not human-labelled retrieval relevance or claim-by-claim citation verification. The manual correctness and faithfulness judgements are based on saved outputs and should be explainable from the retrieved passages. The results are limited to three documents, 12 tuning questions and six final questions.
